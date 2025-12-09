@@ -1,0 +1,48 @@
+Senior Backend Engineer - Fintech
+
+Company: TechFin Solutions
+Location: Remote / San Francisco, CA
+Experience: 5+ years
+
+Job Summary:
+We are seeking an experienced Senior Backend Engineer to join our fintech platform team. You will be responsible for designing and building scalable microservices that power our payment processing and financial management systems. The ideal candidate has strong experience in Python, distributed systems, and cloud infrastructure.
+
+Key Responsibilities:
+- Design, develop, and maintain high-performance backend services and APIs
+- Build scalable microservices architecture using Python and modern frameworks
+- Implement secure payment processing systems and financial transaction workflows
+- Work with databases including PostgreSQL, Redis, and MongoDB
+- Collaborate with frontend teams to integrate REST APIs and GraphQL endpoints
+- Optimize system performance and ensure 99.9% uptime
+- Write comprehensive unit tests and maintain CI/CD pipelines
+- Mentor junior engineers and conduct code reviews
+- Participate in architecture decisions and technical planning
+
+Required Skills:
+- 5+ years of professional backend development experience
+- Strong proficiency in Python and modern frameworks (Django, FastAPI, or Flask)
+- Experience with microservices architecture and distributed systems
+- Solid understanding of SQL and NoSQL databases (PostgreSQL, MongoDB, Redis)
+- Proficiency with RESTful API design and GraphQL
+- Experience with cloud platforms (AWS, GCP, or Azure)
+- Strong knowledge of Docker and Kubernetes
+- Experience with CI/CD tools (Jenkins, GitLab CI, or GitHub Actions)
+- Proficient with Git version control
+
+Preferred Skills:
+- Experience in fintech or payment processing systems
+- Knowledge of message queues (Kafka, RabbitMQ)
+- Familiarity with event-driven architecture
+- Experience with Terraform or infrastructure as code
+- Understanding of security best practices and PCI compliance
+- Bachelor's degree in Computer Science or related field
+
+Tools & Technologies:
+Python, Django, FastAPI, PostgreSQL, MongoDB, Redis, Docker, Kubernetes, AWS, Jenkins, Git, Kafka, RabbitMQ, Terraform, GraphQL
+
+Certifications (Preferred):
+- AWS Certified Solutions Architect
+- Certified Kubernetes Administrator (CKA)
+
+Domain: Fintech, Financial Services, Payment Processing
+

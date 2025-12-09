@@ -1,0 +1,65 @@
+JOHN SMITH
+Backend Software Engineer
+Email: john.smith@email.com | Phone: +1-555-0123 | LinkedIn: linkedin.com/in/johnsmith
+
+PROFESSIONAL SUMMARY
+Highly skilled Backend Engineer with 6+ years of experience building scalable web applications and microservices. Strong expertise in Python, cloud infrastructure, and distributed systems. Proven track record of delivering high-performance APIs and payment processing solutions in fast-paced startup environments. Passionate about clean code, system design, and mentoring junior developers.
+
+TECHNICAL SKILLS
+Programming Languages: Python, Java, JavaScript, SQL, Bash
+Frameworks & Libraries: Django, FastAPI, Flask, Spring Boot, Express.js
+Databases: PostgreSQL, MySQL, MongoDB, Redis, DynamoDB
+Cloud & DevOps: AWS (EC2, S3, Lambda, RDS), Docker, Kubernetes, Jenkins, GitLab CI
+Message Queues: Apache Kafka, RabbitMQ, AWS SQS
+API Technologies: REST API, GraphQL, gRPC
+Tools: Git, GitHub, Postman, Terraform, Ansible, Datadog, ELK Stack
+Methodologies: Agile, Scrum, Microservices, TDD, CI/CD
+
+PROFESSIONAL EXPERIENCE
+
+Senior Backend Engineer | FinPay Technologies | Jan 2021 - Present
+• Architected and developed microservices-based payment processing system handling 10M+ transactions/month
+• Built RESTful APIs and GraphQL endpoints using FastAPI and Django for mobile and web applications
+• Implemented event-driven architecture using Apache Kafka for real-time payment notifications
+• Optimized PostgreSQL database queries reducing response time by 60%
+• Designed and deployed services on AWS using Docker and Kubernetes, achieving 99.95% uptime
+• Integrated third-party payment gateways (Stripe, PayPal) with PCI DSS compliance
+• Led code reviews and mentored 3 junior engineers on best practices
+• Technologies: Python, FastAPI, Django, PostgreSQL, Redis, Kafka, Docker, Kubernetes, AWS
+
+Backend Software Engineer | CloudTech Solutions | Mar 2018 - Dec 2020
+• Developed scalable backend services for SaaS platform serving 50K+ users
+• Created REST APIs using Flask and Django for customer management and analytics
+• Implemented caching strategies with Redis improving API performance by 40%
+• Built automated CI/CD pipelines using Jenkins and GitLab CI
+• Migrated monolithic application to microservices architecture
+• Worked with MongoDB and PostgreSQL for data persistence
+• Technologies: Python, Flask, Django, PostgreSQL, MongoDB, Redis, Docker, AWS, Jenkins
+
+Junior Software Engineer | StartupXYZ | Jun 2017 - Feb 2018
+• Developed backend features for e-commerce platform using Django
+• Created RESTful APIs for product catalog and order management
+• Wrote unit tests and integration tests achieving 85% code coverage
+• Collaborated with frontend team using Git and Agile methodologies
+• Technologies: Python, Django, MySQL, Redis, Git
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of California, Berkeley | 2013 - 2017
+GPA: 3.7/4.0
+
+CERTIFICATIONS
+• AWS Certified Solutions Architect - Associate (2022)
+• Docker Certified Associate (2021)
+• Python Institute PCAP Certification (2019)
+
+PROJECTS
+• Open-source contributor to Django REST Framework
+• Built personal finance management API used by 1000+ users
+• Created Python library for payment gateway integration (500+ GitHub stars)
+
+ACHIEVEMENTS
+• Reduced infrastructure costs by 30% through optimization
+• Improved system reliability from 99.5% to 99.95% uptime
+• Recognized as "Engineer of the Quarter" twice at FinPay Technologies
+

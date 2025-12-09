@@ -1,0 +1,258 @@
+{
+  "feature_scores": {
+    "summary_score": 0.847,
+    "skill_score": 0.923,
+    "tools_score": 0.881,
+    "experience_score": 0.95,
+    "certification_score": 0.85,
+    "responsibility_score": 0.892,
+    "domain_score": 1.0,
+    "role_match_score": 0.98
+  },
+  "weighted_final_score": 91.37,
+  "reasoning": "Overall Match Quality: Excellent Match (91.4/100)\n\nDetailed Analysis:\n\n1. Skills Match (92.3%): Excellent\n   - JD requires 22 skills\n   - Resume demonstrates 26 skills\n   - Strong semantic alignment between required and demonstrated skills\n\n2. Experience Match (95.0%): Excellent\n   - Required: 5+ years\n   - Candidate has: 6+ years\n\n3. Tools & Technologies (88.1%): Excellent\n   - JD mentions 14 tools\n   - Resume shows 15 tools\n\n4. Responsibilities Alignment (89.2%): Excellent\n\n5. Profile Summary Match (84.7%): Excellent\n\n6. Domain Match (100.0%): fintech vs fintech\n7. Role Type Match (98.0%): Backend vs Backend\n\n8. Certifications (85.0%): Excellent\n   - JD requires 2 certifications\n   - Resume has 3 certifications\n\nRecommendation:\n✅ Strong candidate - Highly recommended for interview",
+  "feature_comparison_table": {
+    "summary": {
+      "jd": "We are seeking an experienced Senior Backend Engineer to join our fintech platform team. You will be r...",
+      "resume": "Highly skilled Backend Engineer with 6+ years of experience building scalable web applications and mi...",
+      "score": 84.7,
+      "match_quality": "Excellent"
+    },
+    "skills": {
+      "jd": [
+        "Agile",
+        "C#",
+        "Ci/Cd",
+        "Django",
+        "Docker",
+        "Fastapi",
+        "Flask",
+        "Git",
+        "Graphql",
+        "Kubernetes",
+        "Microservices"
+      ],
+      "resume": [
+        "Agile",
+        "Airflow",
+        "Angular",
+        "Apache Kafka",
+        "Bash",
+        "Big Data",
+        "Bootstrap",
+        "Business Intelligence",
+        "Cassandra",
+        "Ci/Cd",
+        "Computer Vision"
+      ],
+      "jd_count": 22,
+      "resume_count": 26,
+      "score": 92.3,
+      "match_quality": "Excellent"
+    },
+    "tools": {
+      "jd": [
+        "Bitbucket",
+        "Docker",
+        "Git",
+        "GitHub",
+        "GitLab",
+        "IntelliJ",
+        "Jenkins",
+        "Jira",
+        "Jupyter",
+        "Postman"
+      ],
+      "resume": [
+        "Bitbucket",
+        "Docker",
+        "Git",
+        "GitHub",
+        "GitLab",
+        "IntelliJ",
+        "Jenkins",
+        "Jira",
+        "Jupyter",
+        "Postman"
+      ],
+      "jd_count": 14,
+      "resume_count": 15,
+      "score": 88.1,
+      "match_quality": "Excellent"
+    },
+    "experience": {
+      "jd": "5+ years",
+      "resume": "6+ years",
+      "score": 95.0,
+      "match_quality": "Excellent"
+    },
+    "certifications": {
+      "jd": [
+        "AWS Certified Solutions Architect",
+        "Certified Kubernetes Administrator (CKA)"
+      ],
+      "resume": [
+        "AWS Certified Solutions Architect - Associate (2022)",
+        "Docker Certified Associate (2021)",
+        "Python Institute PCAP Certification (2019)"
+      ],
+      "jd_count": 2,
+      "resume_count": 3,
+      "score": 85.0,
+      "match_quality": "Excellent"
+    },
+    "responsibilities": {
+      "jd_count": 9,
+      "resume_count": 15,
+      "score": 89.2,
+      "match_quality": "Excellent"
+    },
+    "domain": {
+      "jd": "fintech",
+      "resume": "fintech",
+      "score": 100.0,
+      "match_quality": "Excellent"
+    },
+    "role_type": {
+      "jd": "Backend",
+      "resume": "Backend",
+      "score": 98.0,
+      "match_quality": "Excellent"
+    }
+  },
+  "jd_features": {
+    "summary": "We are seeking an experienced Senior Backend Engineer to join our fintech platform team. You will be responsible for designing and building scalable microservices that power our payment processing and financial management systems. The ideal candidate has strong experience in Python, distributed systems, and cloud infrastructure.",
+    "experience_years": "5+ years",
+    "skills": [
+      "Agile",
+      "C#",
+      "Ci/Cd",
+      "Django",
+      "Docker",
+      "Fastapi",
+      "Flask",
+      "Git",
+      "Graphql",
+      "Kubernetes",
+      "Microservices",
+      "MongoDB",
+      "PostgreSQL",
+      "Python",
+      "Redis",
+      "Rest Api",
+      "Scrum",
+      "Serverless",
+      "Spring",
+      "Spring Boot",
+      "SQL",
+      "Tdd"
+    ],
+    "tools": [
+      "Bitbucket",
+      "Docker",
+      "Git",
+      "GitHub",
+      "GitLab",
+      "IntelliJ",
+      "Jenkins",
+      "Jira",
+      "Jupyter",
+      "Postman",
+      "PyCharm",
+      "Slack",
+      "Terraform",
+      "VS Code"
+    ],
+    "responsibilities": [
+      "design, develop, and maintain high-performance backend services and apis",
+      "build scalable microservices architecture using python and modern frameworks",
+      "implement secure payment processing systems and financial transaction workflows",
+      "work with databases including postgresql, redis, and mongodb",
+      "collaborate with frontend teams to integrate rest apis and graphql endpoints",
+      "optimize system performance and ensure 99.9% uptime",
+      "write comprehensive unit tests and maintain ci/cd pipelines",
+      "mentor junior engineers and conduct code reviews",
+      "participate in architecture decisions and technical planning"
+    ],
+    "certifications": [
+      "AWS Certified Solutions Architect",
+      "Certified Kubernetes Administrator (CKA)"
+    ],
+    "domain": "fintech",
+    "role_type": "Backend"
+  },
+  "resume_features": {
+    "summary": "Highly skilled Backend Engineer with 6+ years of experience building scalable web applications and microservices. Strong expertise in Python, cloud infrastructure, and distributed systems. Proven track record of delivering high-performance APIs and payment processing solutions in fast-paced startup environments. Passionate about clean code, system design, and mentoring junior developers.",
+    "experience_years": "6+ years",
+    "skills": [
+      "Agile",
+      "Airflow",
+      "Angular",
+      "Apache Kafka",
+      "Bash",
+      "Big Data",
+      "Bootstrap",
+      "Business Intelligence",
+      "Cassandra",
+      "Ci/Cd",
+      "Computer Vision",
+      "Deep Learning",
+      "Django",
+      "Docker",
+      "Express",
+      "Fastapi",
+      "Flask",
+      "Git",
+      "Graphql",
+      "Java",
+      "JavaScript",
+      "Kubernetes",
+      "Machine Learning",
+      "Microservices",
+      "MongoDB",
+      "Python"
+    ],
+    "tools": [
+      "Bitbucket",
+      "Docker",
+      "Datadog",
+      "Git",
+      "GitHub",
+      "GitLab",
+      "Jenkins",
+      "Jira",
+      "Postman",
+      "Terraform",
+      "Ansible",
+      "ELK Stack",
+      "Grafana",
+      "Prometheus",
+      "Splunk"
+    ],
+    "responsibilities": [
+      "architected and developed microservices-based payment processing system handling 10m+ transactions/month",
+      "built restful apis and graphql endpoints using fastapi and django for mobile and web applications",
+      "implemented event-driven architecture using apache kafka for real-time payment notifications",
+      "optimized postgresql database queries reducing response time by 60%",
+      "designed and deployed services on aws using docker and kubernetes, achieving 99.95% uptime",
+      "integrated third-party payment gateways (stripe, paypal) with pci dss compliance",
+      "led code reviews and mentored 3 junior engineers on best practices",
+      "developed scalable backend services for saas platform serving 50k+ users",
+      "created rest apis using flask and django for customer management and analytics",
+      "implemented caching strategies with redis improving api performance by 40%",
+      "built automated ci/cd pipelines using jenkins and gitlab ci",
+      "migrated monolithic application to microservices architecture",
+      "worked with mongodb and postgresql for data persistence",
+      "developed backend features for e-commerce platform using django",
+      "created restful apis for product catalog and order management"
+    ],
+    "certifications": [
+      "AWS Certified Solutions Architect - Associate (2022)",
+      "Docker Certified Associate (2021)",
+      "Python Institute PCAP Certification (2019)"
+    ],
+    "domain": "fintech",
+    "role_type": "Backend"
+  }
+}
+
